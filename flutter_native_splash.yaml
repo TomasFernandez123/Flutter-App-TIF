@@ -1,0 +1,6 @@
+flutter_native_splash:
+  android: true
+  web: false
+
+  image: 'assets/moon.png'
+  color: "#ffffff"
